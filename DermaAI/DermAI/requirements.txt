@@ -1,0 +1,8 @@
+flask
+numpy
+tensorflow
+werkzeug
+groq
+tf-keras
+python-dotenv
+Pillow
